@@ -1,0 +1,699 @@
+{
+  "file": "drawing-set-2.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "assembly": "BV6-1000",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1100",
+              "description": "BODY ASSEMBLY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BV6-1200",
+              "description": "SLIDE JAW ASSEMBLY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "BV6-1300",
+              "description": "SCREW AND HANDLE ASSEMBLY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "BV6-1400",
+              "description": "SWIVEL BASE ASSEMBLY",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "BV6-1500",
+              "description": "ANVIL INSERT KIT",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "BV6-1600",
+              "description": "HARDWARE KIT",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "BV6-1001",
+              "description": "PLATE, JAW",
+              "material": "4140 HT 40-45 HRC",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "BV6-1002",
+              "description": "JAW, PIPE",
+              "material": "4140 HT 40-45 HRC",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "BV6-1003",
+              "description": "PLATE, KEEPER",
+              "material": "ASTM A36",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "BV6-1004",
+              "description": "STRIP, WEAR",
+              "material": "ACETAL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "11",
+              "part_number": "BV6-1005",
+              "description": "COVER, SCREW",
+              "material": "16 GA CRS",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "12",
+              "part_number": "BV6-1006",
+              "description": "BODY",
+              "material": "DUCTILE IRON 65-45-12",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "14",
+              "part_number": "BV6-1007",
+              "description": "JAW, SLIDE",
+              "material": "CL 30 GRAY IRON",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "15",
+              "part_number": "BV6-1008",
+              "description": "SCREW, LEAD",
+              "material": "4140 HT",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "16",
+              "part_number": "HW-7753-30",
+              "description": "SCREW, CAP, SOCKET HD 1/4-20 X 3/4",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "17",
+              "part_number": "HW-1594-35",
+              "description": "SCREW, SET, CUP PT 1/4-20 X 1/4",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "18",
+              "part_number": "HW-5163-28",
+              "description": "WASHER, FLAT 1/2",
+              "material": "ASME B18.22.1 STL ZP",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "19",
+              "part_number": "HW-9185-16",
+              "description": "PIN, ROLL 1/8 X 1",
+              "material": "ASME B18.8.2 STL",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "20",
+              "part_number": "HW-4837-31",
+              "description": "FITTING, GREASE 1/4-28 STR",
+              "material": "STL ZP",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "21",
+              "part_number": "HW-3830-05",
+              "description": "SCREW, CAP, HEX HD 5/16-18 X 1-1/2",
+              "material": "SAE J429 GR 5 ZP",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "22",
+              "part_number": "HW-4682-30",
+              "description": "NUT, HEX, JAM 1/2-13",
+              "material": "SAE GR 5",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "23",
+              "part_number": "HW-8696-40",
+              "description": "WASHER, LOCK, SPLIT 1/2",
+              "material": "ASME B18.21.1",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "24",
+              "part_number": "CM-908",
+              "description": "COMPOUND, THREADLOCKING, MED STR",
+              "material": "COMMERCIAL",
+              "quantity": "AR",
+              "extra": {}
+            },
+            {
+              "item": "25",
+              "part_number": "CM-339",
+              "description": "GREASE, LITHIUM, EP2",
+              "material": "COMMERCIAL",
+              "quantity": "AR",
+              "extra": {}
+            },
+            {
+              "item": "26",
+              "part_number": "BV6-1000-SPEC",
+              "description": "SPECIFICATION, FINISH AND PAINT",
+              "material": null,
+              "quantity": "REF",
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "21"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": "BV6-1100",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1101",
+              "description": "BODY",
+              "material": "DUCTILE IRON 65-45-12",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BV6-1102",
+              "description": "INSERT, ANVIL",
+              "material": "4140 HT 40-45 HRC",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "BV6-1103",
+              "description": "PLATE, KEEPER",
+              "material": "ASTM A36",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "BV6-1104",
+              "description": "GIB",
+              "material": "BRONZE C932",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HW-6524-13",
+              "description": "SCREW, CAP, SOCKET HD 1/2-13 X 1-1/2",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HW-3285-10",
+              "description": "WASHER, FLAT 1/2",
+              "material": "ASME B18.22.1 STL ZP",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "HW-7489-01",
+              "description": "PIN, DOWEL 1/8 X 3/4",
+              "material": "ASME B18.8.2 HDN",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "HW-1351-03",
+              "description": "FITTING, GREASE 1/4-28 STR",
+              "material": "STL ZP",
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": [
+        {
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1201",
+              "description": "JAW, SLIDE",
+              "material": "CL 30 GRAY IRON",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BYV6-1202",
+              "description": "PLATE, JAW ,",
+              "material": "4140 HT 40-45 HRC “",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "BV6-1203",
+              "description": "BLOCK, NUT.",
+              "material": "BRONZE C932",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "HW-2438-24",
+              "description": "SCREW, CAP, SOCKET HD 5/16-18 X 1",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HW-4630-15",
+              "description": "SCREW, SET, CUP PT 1/4-20 X 1/4",
+              "material": "ASME B18.3 ALLOY STL -",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HW-3871-03",
+              "description": "WASHER, LOCK, SPLIT 3/8",
+              "material": "ASME B18.21.1",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "HW-5060-27",
+              "description": "PIN, ROLL 3/16 X 1 .",
+              "material": "ASME B18.8.2 STL",
+              "quantity": null,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": "BV6-1300",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1301",
+              "description": "SCREW, LEAD",
+              "material": "1045 CD STL",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BV6-1302",
+              "description": "HANDLE",
+              "material": "1045 CD STL",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "BV6-1303",
+              "description": "KNOB, HANDLE",
+              "material": "ACETAL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "BV6-1304",
+              "description": "COLLAR, THRUST",
+              "material": "1045 CD STL",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HW-8808-31",
+              "description": "WASHER, FLAT 5/16",
+              "material": "ASME B18.22.1 STL ZP",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HW-3532-16",
+              "description": "PIN, ROLL 1/4 X 5/8",
+              "material": "ASME B18.8.2 STL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "HW-3102-25",
+              "description": "RING, RETAINING, EXT 3/8 SHAFT",
+              "material": "SPRING STL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "HW-5498-09",
+              "description": "BEARING, THRUST, NEEDLE NTA-1625",
+              "material": "PURCH",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "CM-638",
+              "description": "COMPOUND, THREADLOCKING, MED STR",
+              "material": "COMMERCIAL",
+              "quantity": "AR",
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": []
+    },
+    {
+      "page": 9,
+      "boms": [
+        {
+          "assembly": "BV6-1",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1401",
+              "description": "BASE, SWIVEL",
+              "material": "‘ DUCTILE IRON 65-45-12",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BV6-1402",
+              "description": "PLATE, LOCK",
+              "material": "ASTM A36",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "BV6-1403",
+              "description": "LEVER, CLAMP ;",
+              "material": "1045 CD STL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "HW-7561-13",
+              "description": "SCREW, CAP, HEX HD 3/8-16 X 1/2",
+              "material": "SAE J429 GR 5 ZP",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HW-2661-17",
+              "description": "NUT, HEX, JAM 3/8-16",
+              "material": "SAEGR5 .",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HW-3194-06",
+              "description": "WASHER, FLAT 5/16",
+              "material": "ASME B18.22.1 STL ZP",
+              "quantity": 12,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 10,
+      "boms": []
+    },
+    {
+      "page": 11,
+      "boms": [
+        {
+          "assembly": "BV6-1500",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1501",
+              "description": "INSERT, ANVIL",
+              "material": "4140 HT 40-45 HRC",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "BV6-1502",
+              "description": "SPACER",
+              "material": "1045 CD STL",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "HW-8064-40",
+              "description": "SCREW, CAP, SOCKET HD 1/4-20 X 1/2",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 16,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 12,
+      "boms": [
+        {
+          "assembly": "BV6-1600",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "BV6-1601",
+              "description": "PLATE, KEEPER",
+              "material": "ASTM A36",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "HW-6972-11",
+              "description": "SCREW, CAP, SOCKET HD 1/4-20 X 3/4",
+              "material": "ASME B18.3 ALLOY STL",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "HW-8091-27",
+              "description": "SCREW, CAP, HEX HD 5/16-18 X 2",
+              "material": "SAE J429 GR 5 ZP",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "HW-3918-05",
+              "description": "NUT, HEX, JAM 1/4-20",
+              "material": "SAE GR 5",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HW-3603-39",
+              "description": "WASHER, FLAT 5/16",
+              "material": "ASME B18.22.1 STL ZP",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HW-7460-05",
+              "description": "WASHER, LOCK, SPLIT 1/2",
+              "material": "ASME B18.21.1",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "HW-7697-24",
+              "description": "PIN, ROLL 3/16 X 3/4",
+              "material": "ASME B18.8.2 STL",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "HW-4775-25",
+              "description": "PIN, DOWEL 3/16 X 1",
+              "material": "ASME B18.8.2 HDN",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "HW-2591-08",
+              "description": "KEY, WOODRUFF NO. 404",
+              "material": "1018 STL",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "HW-6878-22",
+              "description": "SPRING, COMPRESSION .48 OD X 1.25 LG",
+              "material": "MUSIC WIRE",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "11",
+              "part_number": "CM-416",
+              "description": "COMPOUND, THREADLOCKING, MED STR",
+              "material": "COMMERCIAL",
+              "quantity": "AR",
+              "extra": {}
+            },
+            {
+              "item": "12",
+              "part_number": "CM-291",
+              "description": "GREASE, LITHIUM, EP2",
+              "material": "COMMERCIAL",
+              "quantity": "AR",
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "file": "drawing-set-5-scanned.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-01",
+              "description": "CYLINDER MOUNT ASSY",
+              "material": null,
+              "quantity": 1,
+              "extra": {
+                "remarks": ".SUB ASSY"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-02",
+              "description": "BASE FIXTURE ASSY",
+              "material": null,
+              "quantity": 1,
+              "extra": {
+                "size": "1",
+                "remarks": "SUB ASSY"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-03",
+              "description": "PIVOT PIN SET",
+              "material": null,
+              "quantity": 1,
+              "extra": {
+                "remarks": "SUB ASSY"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-04",
+              "description": "LOCATOR SET ;",
+              "material": null,
+              "quantity": 1,
+              "extra": {
+                "remarks": "SUB ASSY"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": "HCF-05",
+              "description": "MANIFOLD ASSY",
+              "material": null,
+              "quantity": 1,
+              "extra": {
+                "size": ".",
+                "remarks": "SUB ASSY"
+              }
+            },
+            {
+              "item": "6",
+              "part_number": "HCF-00-01",
+              "description": "CLAMP ARM",
+              "material": "EN24",
+              "quantity": 1,
+              "extra": {
+                "size": "170x80x25 :"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": "HCF-00-02",
+              "description": "REST PAD",
+              "material": "OHNS HRD",
+              "quantity": 2,
+              "extra": {
+                "size": "@35x340",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": "HCF-00-03",
+              "description": "STOPPER",
+              "material": "EN8",
+              "quantity": 2,
+              "extra": {
+                "size": "210x140x75",
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "10",
+              "part_number": "HCF-00-04",
+              "description": "SWING ARM",
+              "material": "ENS",
+              "quantity": 4,
+              "extra": {
+                "size": "470x290x16",
+                "remarks": "‘BLACKODISE"
+              }
+            },
+            {
+              "item": "11",
+              "part_number": "HCF-00-05",
+              "description": "KEY PLATE",
+              "material": "MS ;",
+              "quantity": 1,
+              "extra": {
+                "size": "290x210x12"
+              }
+            },
+            {
+              "item": "12",
+              "part_number": "HCF-00-06",
+              "description": "‘CLAMP PAD",
+              "material": "MS ;",
+              "quantity": 1,
+              "extra": {
+                "size": "@12x225"
+              }
+            },
+            {
+              "item": "13",
+              "part_number": "HCF-00-07",
+              "description": "BASE PLATE",
+              "material": "MS ;",
+              "quantity": 4,
+              "extra": {
+                "size": "210x70x25",
+                "remarks": "GRIND"
+              }
+            },
+            {
+              "item": "14",
+              "part_number": "HCF-00-08",
+              "description": "PIVOT PIN",
+              "material": "MS ;",
+              "quantity": 1,
+              "extra": {
+                "size": "30x70 ;"
+              }
+            },
+            {
+              "item": "15",
+              "part_number": "HCF-00-09",
+              "description": "CYLINDER MOUNT ;",
+              "material": "MS ;",
+              "quantity": 1,
+              "extra": {
+                "size": "130x85x55 .",
+                "remarks": "GRIND"
+              }
+            },
+            {
+              "item": "16",
+              "part_number": null,
+              "description": "HEX NUT . ;",
+              "material": "8",
+              "quantity": 12,
+              "extra": {
+                "size": "M8 ISO 4032",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "17",
+              "part_number": null,
+              "description": "PLAIN WASHER",
+              "material": "200HV",
+              "quantity": 4,
+              "extra": {
+                "size": "M16 ISO 7089",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "18",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW",
+              "material": "12.9",
+              "quantity": 4,
+              "extra": {
+                "size": "M10x35 ISO 4762",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "19",
+              "part_number": null,
+              "description": "O-RING",
+              "material": "NBR 70",
+              "quantity": 2,
+              "extra": {
+                "size": "63x3 ISO 3601 - ;",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "20",
+              "part_number": null,
+              "description": "DOWEL PIN",
+              "material": "STEEL HRD",
+              "quantity": 2,
+              "extra": {
+                "size": "8x20 ISO 8734",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "21",
+              "part_number": null,
+              "description": "HEX HEAD BOLT.",
+              "material": "8.8",
+              "quantity": 8,
+              "extra": {
+                "size": "M10x60 ISO 4017.",
+                "remarks": "BOUGHTOUT- -"
+              }
+            },
+            {
+              "item": "22",
+              "part_number": null,
+              "description": "SPRING WASHER .",
+              "material": "SPRING . STEEL ‘",
+              "quantity": 12,
+              "extra": {
+                "size": "B12 DIN 127",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "23",
+              "part_number": null,
+              "description": "GRUB SCREW",
+              "material": "45H",
+              "quantity": 1,
+              "extra": {
+                "size": "M8x8 ISO 4026",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "24",
+              "part_number": null,
+              "description": "SEAL KIT",
+              "material": "NBR",
+              "quantity": 1,
+              "extra": {
+                "size": "FOR CYL 040",
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-01-01",
+              "description": "CYLINDER MOUNT",
+              "material": "MS",
+              "quantity": 2,
+              "extra": {
+                "see": "140x75x75 ;",
+                "remarks": "BLACKODISE __"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-01-02",
+              "description": "SPACER _",
+              "material": "EN8",
+              "quantity": 1,
+              "extra": {
+                "see": "@80xO72x10",
+                "remarks": "as"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-01-03",
+              "description": "KEY PLATE ©",
+              "material": "MS",
+              "quantity": 4,
+              "extra": {
+                "see": "370x350x16",
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-01-04",
+              "description": "BASE PLATE ;",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {
+                "see": "300x150x20"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW",
+              "material": "12.9 .",
+              "quantity": 16,
+              "extra": {
+                "see": "M12x40 ISO 4762",
+                "remarks": "BOUGHT OUT ."
+              }
+            },
+            {
+              "item": "6",
+              "part_number": null,
+              "description": "CIRCLIP EXTERNAL",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {
+                "see": "35x1.75 DIN 471",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "O-RING",
+              "material": "NBR 70 ;",
+              "quantity": 2,
+              "extra": {
+                "see": "63x3.5 ISO 3601",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "DOWEL PIN",
+              "material": "STEEL HRD",
+              "quantity": 2,
+              "extra": {
+                "see": "10x30 ISO 8734 -",
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": [
+        {
+          "assembly": "HCF-02",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-02-01",
+              "description": "BASE PLATE",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {
+                "size": "430x250x10"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-02-02",
+              "description": "LOCATOR PIN",
+              "material": "OHNS HRD.",
+              "quantity": 4,
+              "extra": {
+                "size": "@16x330",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-02-03",
+              "description": "REST PAD",
+              "material": "OHNS HRD",
+              "quantity": 2,
+              "extra": {
+                "size": "@60x170",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-02-04",
+              "description": "SUPPORT BLOCK",
+              "material": "MS.",
+              "quantity": 2,
+              "extra": {
+                "size": "200x135x110"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": "HCF-02-05",
+              "description": "STOPPER",
+              "material": "EN8",
+              "quantity": 4,
+              "extra": {
+                "size": "145x155x105",
+                "remarks": "° ."
+              }
+            },
+            {
+              "item": "6",
+              "part_number": "HCF-02-06",
+              "description": "HEIGHT BLOCK",
+              "material": "MS",
+              "quantity": 4,
+              "extra": {
+                "size": "65x55x55 .",
+                "remarks": "+ ."
+              }
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "HEX HEAD BOLT",
+              "material": "8.8",
+              "quantity": 8,
+              "extra": {
+                "size": "M12x30 ISO 4017",
+                "remarks": "BOUGHT OUT ~"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW",
+              "material": "12.9",
+              "quantity": 8,
+              "extra": {
+                "size": "M8x25 ISO 4762 ‘",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "9",
+              "part_number": null,
+              "description": "DOWEL PIN",
+              "material": "STEEL HRD",
+              "quantity": 4,
+              "extra": {
+                "size": "10x20 ISO 8734 ;",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "10",
+              "part_number": null,
+              "description": "HEX NUT",
+              "material": "8",
+              "quantity": 16,
+              "extra": {
+                "size": "M8 ISO 4032 _ 7",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "141",
+              "part_number": null,
+              "description": "PLAIN WASHER",
+              "material": "200HV",
+              "quantity": 4,
+              "extra": {
+                "size": "M12 ISO 7089",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "12",
+              "part_number": null,
+              "description": "SPRING WASHER",
+              "material": "SPRING STEEL",
+              "quantity": 16,
+              "extra": {
+                "size": "B8 DIN 127",
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "141",
+          "12"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": "HCF-03",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-03-01",
+              "description": "PIVOT PIN",
+              "material": "EN31 HRD",
+              "quantity": 1,
+              "extra": {
+                "sfp_ola": "(040x210",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-03-02",
+              "description": "SPACER",
+              "material": "EN24",
+              "quantity": 1,
+              "extra": {
+                "sfp_ola": "O120xO110x8"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-03-03",
+              "description": "BASE PLATE",
+              "material": "MS",
+              "quantity": 4,
+              "extra": {
+                "sfp_ola": "460x230x12",
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "PLAIN WASHER",
+              "material": "200HV",
+              "quantity": 16,
+              "extra": {
+                "sfp_ola": "M8 ISO 7089",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": null,
+              "description": "CIRCLIP EXTERNAL",
+              "material": "SPRING , STEEL j",
+              "quantity": 4,
+              "extra": {
+                "sfp_ola": "25x1.2 DIN 471",
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": [
+        {
+          "assembly": "HCF-04",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-04-01",
+              "description": "LOCATOR PIN",
+              "material": "OHNS HRD",
+              "quantity": null,
+              "extra": {
+                "se": "@20x60 i",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-04-02",
+              "description": "LOCATOR BUSH",
+              "material": "OHNS HRD",
+              "quantity": 4,
+              "extra": {
+                "se": "O72x062x15",
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "SOCKET HEAD.CAP SCREW",
+              "material": "12.9",
+              "quantity": 4,
+              "extra": {
+                "se": "M12x25 ISO 4762",
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "DOWEL PIN",
+              "material": "STEEL HRD",
+              "quantity": 4,
+              "extra": {
+                "se": "6x20 ISO 8734",
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 9,
+      "boms": []
+    },
+    {
+      "page": 10,
+      "boms": [
+        {
+          "assembly": "HCF-05-03",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-05-01",
+              "description": null,
+              "material": "AL 6061",
+              "quantity": 2,
+              "extra": {
+                "part_name": "MANIFOLD BLOCK",
+                "size": "130x150x60",
+                "lia_esp_oils": "rr | ar | size",
+                "mnup_vo": "ee el"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-05-02",
+              "description": null,
+              "material": "MS",
+              "quantity": 1,
+              "extra": {
+                "part_name": "SUPPORT BLOCK.",
+                "size": "1 20x90x40",
+                "remarks": "GRIND",
+                "lia_esp_oils": "FINISH | MASS °",
+                "mnup_vo": "DRAWING NO. .",
+                "b": "REV",
+                "10_of_12": "SHEET"
+              }
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 11,
+      "boms": []
+    },
+    {
+      "page": 12,
+      "boms": []
+    }
+  ]
+}

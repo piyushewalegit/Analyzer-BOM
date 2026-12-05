@@ -1,0 +1,779 @@
+{
+  "file": "drawing-set-4.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "assembly": "MB-000",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-100",
+              "description": "motor base",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-200",
+              "description": "belt guard",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "MB-300",
+              "description": "tensioner",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "MB-400",
+              "description": "pulley set",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "MB-500",
+              "description": "jacking bolt set",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "MB-600",
+              "description": "anti-vibration mount set",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "MB-000-01",
+              "description": "spacer ø35xø15x8",
+              "material": "en8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "MB-000-02",
+              "description": "cable tray bracket 460x100x10",
+              "material": "ms",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "MB-000-03",
+              "description": "lifting lug 140x40x20",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "MB-000-04",
+              "description": "base channel rhs 80x40x4 x 300",
+              "material": "ms",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "11",
+              "part_number": "MB-000-05",
+              "description": "stiffener 200x80x16",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "12",
+              "part_number": "MB-000-06",
+              "description": "motor base plate 340x270x10",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "13",
+              "part_number": "MB-000-07",
+              "description": "slide rail isa 50x50x6 x 1150",
+              "material": "\"",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "14",
+              "part_number": "MB-000-08",
+              "description": "adjusting screw block 55x80x35",
+              "material": "\"",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "15",
+              "part_number": "MB-000-09",
+              "description": "tension bracket 350x140x16",
+              "material": "ms is2062",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "16",
+              "part_number": "MB-000-10",
+              "description": "jacking bolt block 200x70x65",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "17",
+              "part_number": "MB-000-11",
+              "description": "guard panel 600x400x1.6",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "18",
+              "part_number": "MB-000-12",
+              "description": "guard frame ismc 125 x 950",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "19",
+              "part_number": "MB-000-13",
+              "description": "mesh panel 350x450x1.6",
+              "material": "ms is2062",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "20",
+              "part_number": "MB-000-14",
+              "description": "inspection door 400x300x2",
+              "material": "ms is2062",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "22",
+              "part_number": "F-6565",
+              "description": "hex head bolt M12x25",
+              "material": "8.8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "23",
+              "part_number": "F-3900",
+              "description": "hex nut M12",
+              "material": "8",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "24",
+              "part_number": "F-3207",
+              "description": "plain washer M10",
+              "material": "200hv",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "25",
+              "part_number": "F-8709",
+              "description": "spring washer B12",
+              "material": "spring steel",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "26",
+              "part_number": "F-6037",
+              "description": "eye bolt M10",
+              "material": "c15",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "27",
+              "part_number": "F-8542",
+              "description": "v-belt SPA 1600",
+              "material": "rubber",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "28",
+              "part_number": "F-6027",
+              "description": "anchor bolt M12x300",
+              "material": "4.6",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "29",
+              "part_number": "F-3972",
+              "description": "socket head cap screw M10x40",
+              "material": "12.9",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "30",
+              "part_number": "F-2414",
+              "description": "grub screw M8x8",
+              "material": "45h",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "31",
+              "part_number": "F-9574",
+              "description": "deep groove ball bearing 6207-2RS",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "32",
+              "part_number": "F-3134",
+              "description": "circlip external 35x1.2",
+              "material": "spring steel",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "33",
+              "part_number": "F-4056",
+              "description": "parallel key A8x7x50",
+              "material": "c45",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "34",
+              "part_number": "F-2610",
+              "description": "o-ring 40x3",
+              "material": "nbr 70",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "35",
+              "part_number": "F-4398",
+              "description": "oil seal A30x52x8",
+              "material": "nbr",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "36",
+              "part_number": "F-9004",
+              "description": "grease nipple AM8x1",
+              "material": "steel zp",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "37",
+              "part_number": "F-5027",
+              "description": "dowel pin 10x30",
+              "material": "steel hrd",
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-100-01",
+              "description": "Motor base plate 470x360x10",
+              "material": "7 ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-100-02",
+              "description": "slide rail isa 50x50x6 x 925",
+              "material": "ir",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "MB-100-03",
+              "description": "adjusting screw block 210x100x100",
+              "material": "ms is2062",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "",
+              "part_number": "MB-100-04",
+              "description": "base channel rhs 80x40x4 x 1200",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "MB-100-05",
+              "description": "stiffener 210x110x10",
+              "material": "ms:",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "F-4857",
+              "description": "hex head bolt M12x60",
+              "material": "8.8",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "F-6412",
+              "description": "hex nut M12",
+              "material": "8",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "F-2662",
+              "description": "plain washer M10",
+              "material": "| 200hv ©",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": null,
+              "description": "spring washer B8& F-2876",
+              "material": "spring steel",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "10",
+              "part_number": "F-8102",
+              "description": "socket head cap screw M10x60",
+              "material": "=",
+              "quantity": null,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": [
+        {
+          "assembly": "MB-200",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-200-01",
+              "description": "guard panel 300x250x2",
+              "material": "crca 1.6",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-200-02",
+              "description": "guard frame isa 50x50x6 x 300",
+              "material": "ms",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "MB-200-03",
+              "description": "mesh panel 550x400x1.6",
+              "material": "crca 1.6",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "MB-200-04",
+              "description": "inspection door 400x200x2",
+              "material": "crca 1.6",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "MB-200-05",
+              "description": "hinge plate 230x160x12",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "MB-200-06",
+              "description": "motor base plate 500x210x20",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "F-7681",
+              "description": "hex head bolt M8x25",
+              "material": "8.8",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "8",
+              "part_number": "F-9025",
+              "description": "blind rivet 4x10",
+              "material": "al",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "9",
+              "part_number": "F-8615",
+              "description": "hex nut M10",
+              "material": "8",
+              "quantity": 12,
+              "extra": {}
+            }
+          ]
+        },
+        {
+          "assembly": "MB-290",
+          "rows": [
+            {
+              "item": "K1",
+              "part_number": "F-3473",
+              "description": "hex head bolt M12x60",
+              "material": "8.8",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "K2",
+              "part_number": "F-7626",
+              "description": "hex nut M12",
+              "material": "8",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "K3",
+              "part_number": "F-4326",
+              "description": "plain washer M10",
+              "material": "200hv",
+              "quantity": 8,
+              "extra": {}
+            },
+            {
+              "item": "K4",
+              "part_number": "F-6349",
+              "description": "spring washer B12",
+              "material": "spring steel",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "K5",
+              "part_number": "F-5084",
+              "description": "eye bolt M12",
+              "material": "c15",
+              "quantity": 2,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": "MB-300",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-300-01",
+              "description": "adjusting screw block 120x60x115",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-300-02",
+              "description": "tension bracket 240x180x8",
+              "material": "ms is2062",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "MB-300-03",
+              "description": "adjusting screw ø60x195",
+              "material": "en8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "F-2207",
+              "description": "hex head bolt M8x60",
+              "material": "8.8",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "F-2869",
+              "description": "hex nut M10",
+              "material": "8",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "F-1990",
+              "description": "plain washer M8",
+              "material": "200hv",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": "F-1809",
+              "description": "split pin 4x25",
+              "material": "steel",
+              "quantity": 4,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": [
+          "10"
+        ]
+      }
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": []
+    },
+    {
+      "page": 9,
+      "boms": [
+        {
+          "assembly": "MB-400",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": null,
+              "description": "pulley 0160 2-spa ianoi",
+              "material": "‘ ci fg260",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": null,
+              "description": "grub screw M8x10 estes",
+              "material": "45h",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "v-belt SPA 1600 F.3293 |",
+              "material": "rubber",
+              "quantity": 4,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [
+          "1",
+          "2",
+          "3"
+        ],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 10,
+      "boms": []
+    },
+    {
+      "page": 11,
+      "boms": [
+        {
+          "assembly": "MB-500",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-500-01",
+              "description": "jacking bolt block 195x145x30",
+              "material": "ms",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-500-02",
+              "description": "adjusting screw ø16x60",
+              "material": "en8",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "MB-500-03",
+              "description": "motor base plate 180x170x8",
+              "material": "ms is2062",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "F-1048",
+              "description": "hex head bolt M12x25",
+              "material": "8.8",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "F-4659",
+              "description": "hex nut M8",
+              "material": "8",
+              "quantity": 12,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "F-5783",
+              "description": "plain washer M12",
+              "material": "200hv",
+              "quantity": 12,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    },
+    {
+      "page": 12,
+      "boms": []
+    },
+    {
+      "page": 13,
+      "boms": [
+        {
+          "assembly": "MB-600",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "MB-600-01",
+              "description": "spacer ø50xø35x10",
+              "material": "en19",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "MB-600-02",
+              "description": "anti-vibration pad 290x230x25",
+              "material": "neoprene 60sh",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "F-9634",
+              "description": "hex head bolt M10x40",
+              "material": "8.8",
+              "quantity": 12,
+              "extra": {}
+            }
+          ]
+        }
+      ],
+      "balloon_check": {
+        "rows_without_balloon": [],
+        "balloons_without_row": []
+      }
+    }
+  ]
+}
