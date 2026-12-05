@@ -44,8 +44,6 @@ Python 3.10+ (tested on Python 3.12) is recommended:
 python -m venv .venv
 # Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
-# Linux / macOS:
-source .venv/bin/activate
 
 pip install -r requirements.txt
 ```
@@ -53,14 +51,13 @@ pip install -r requirements.txt
 ### 2. Tesseract OCR Setup
 
 - **Windows**: Install Tesseract OCR (e.g., UB-Mannheim build `tesseract-ocr-w64-setup` or `winget install UB-Mannheim.TesseractOCR`). The extractor automatically checks `PATH`, `TESSERACT_CMD`, `C:\Program Files\Tesseract-OCR\tesseract.exe`, and `%LOCALAPPDATA%\Programs\Tesseract-OCR\tesseract.exe`.
-- **Ubuntu / Debian**:
-  ```bash
-  sudo apt-get update && sudo apt-get install -y tesseract-ocr
-  ```
-- **macOS**:
-  ```bash
-  brew install tesseract
-  ```
+
+  
+###3.After this
+.\.venv\Scripts\python.exe extract.py analyzer-tensor-bom-challenge-pack output    
+
+.\.venv\Scripts\python.exe analyzer-tensor-bom-challenge-pack\score.py --validate output
+
 
 ## Usage
 
