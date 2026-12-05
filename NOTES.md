@@ -40,3 +40,4 @@ The pipeline processes every PDF page independently through a unified, layout-ag
 2. **Domain-aware OCR post-correction**: Use column-role context (e.g. sequential integers in `item`, numeric/unit patterns in `quantity`) with Tesseract confidence scores to re-OCR low-confidence `item`/`quantity` cells at higher upscale/different PSMs.
 3. **Improved scanned balloon detection**: Combine Hough circles / template matching with leader-line tracing to distinguish true part balloons from bolt holes and dimension text on scanned sheets.
 4. **Unit test suite**: Add automated regression tests for `data_normalizer`, `table_detector` header classification, and synthetic edge-case tables.
+5. **Add a UI to the project**:Can also add a UI so user can use it efficiently to extract the BOM data.
