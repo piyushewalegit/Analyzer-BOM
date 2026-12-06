@@ -33,6 +33,7 @@ A general-purpose Python pipeline that reads mechanical engineering drawing PDFs
 - **Tesseract OCR (`pytesseract`)**: Offline OCR for full-page word detection and cropped-interior single-cell OCR on scanned pages.
 
 No hosted AI services or LLM APIs are used at runtime.
+### STEPS TO RUN
 
 ## Installation
 
@@ -40,8 +41,7 @@ No hosted AI services or LLM APIs are used at runtime.
 
 Python 3.10+ (tested on Python 3.12) is recommended:
 
-```bash
-python -m venv .venv
+```
 # Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
 
@@ -51,7 +51,9 @@ pip install -r requirements.txt
 ### 2. Tesseract OCR Setup
 
 - **Windows**: Install Tesseract OCR (e.g., UB-Mannheim build `tesseract-ocr-w64-setup` or `winget install UB-Mannheim.TesseractOCR`). The extractor automatically checks `PATH`, `TESSERACT_CMD`, `C:\Program Files\Tesseract-OCR\tesseract.exe`, and `%LOCALAPPDATA%\Programs\Tesseract-OCR\tesseract.exe`.
-
+```
+**check tesseract OCR**:-tesseract --version
+```
   
 ### 3. To get output and validate
 ```powershell
@@ -72,15 +74,6 @@ Example:
 
 ```bash
 python extract.py analyzer-tensor-bom-challenge-pack/ output/
-```
-
-Optional flag:
-- `--dpi 300`: Rendering DPI for scanned pages (default: `300`).
-
-Validate the generated JSON structure using the provided validator:
-
-```bash
-python analyzer-tensor-bom-challenge-pack/score.py --validate output/
 ```
 
 ## Output Format
