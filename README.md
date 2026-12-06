@@ -53,10 +53,11 @@ pip install -r requirements.txt
 - **Windows**: Install Tesseract OCR (e.g., UB-Mannheim build `tesseract-ocr-w64-setup` or `winget install UB-Mannheim.TesseractOCR`). The extractor automatically checks `PATH`, `TESSERACT_CMD`, `C:\Program Files\Tesseract-OCR\tesseract.exe`, and `%LOCALAPPDATA%\Programs\Tesseract-OCR\tesseract.exe`.
 
   
-### 3.To get output and validate
-\.venv\Scripts\python.exe extract.py analyzer-tensor-bom-challenge-pack output    
-
-\.venv\Scripts\python.exe analyzer-tensor-bom-challenge-pack\score.py --validate output
+### 3. To get output and validate
+```powershell
+.\.venv\Scripts\python.exe extract.py analyzer-tensor-bom-challenge-pack output
+.\.venv\Scripts\python.exe analyzer-tensor-bom-challenge-pack\score.py --validate output
+```
 
 
 ## Usage

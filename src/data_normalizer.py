@@ -56,8 +56,20 @@ ANY_NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)?")
 
 
 def strip_ocr_junk(value: Any) -> str | None:
-    """Trim border artifacts (stray quotes, pipes, dashes) from both ends of an OCR'd cell."""
-    text = collapse_spaces(value).strip(OCR_EDGE_JUNK).strip()
+    """Trim border artifacts from both ends of an OCR'd cell, while preserving ditto marks."""
+    text = collapse_spaces(value)
+    if not text:
+        return None
+    if is_ditto(text):
+        return text
+    text = text.strip(OCR_EDGE_JUNK).strip()
+    if text.endswith(".") and text.upper() not in {"DO.", "REF.", "NO."}:
+        text = text.rstrip(".").strip()
+    if not text:
+        return None
+    # Common OCR substitutions on engineering grades and diameter symbols
+    text = re.sub(r"^\$(?=\d{3}[A-Za-z])", "S", text)
+    text = re.sub(r"@(?=\d)", "Ø", text)
     return text or None
 
 
@@ -68,11 +80,15 @@ def clean_ocr_item(value: Any) -> str | None:
 
 
 def clean_ocr_quantity(value: Any) -> str | None:
-    """Reduce a noisy quantity cell to AR / REF / a number; None if nothing usable remains."""
+    """Reduce a noisy quantity cell to AR / REF / ditto / '1 SET' / a number; None if unusable."""
     text = strip_ocr_junk(value)
     if not text:
         return None
-    if text.upper() in AR_TOKENS | REF_TOKENS:
+    if (
+        is_ditto(text)
+        or QTY_WITH_UNIT_RE.match(text)
+        or text.upper() in AR_TOKENS | REF_TOKENS
+    ):
         return text
     m = ANY_NUMBER_RE.search(text)
     return m.group(0) if m else None

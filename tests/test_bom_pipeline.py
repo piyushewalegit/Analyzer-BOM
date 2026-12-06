@@ -6,10 +6,12 @@ import unittest
 
 from src.data_normalizer import (
     clean_nullable,
+    clean_ocr_quantity,
     is_deleted_row,
     normalize_quantity,
     resolve_ditto_rows,
     split_stacked_cell,
+    strip_ocr_junk,
 )
 from src.table_detector import CandidateTable, is_bom_table
 
@@ -53,6 +55,14 @@ class TestDataNormalizer(unittest.TestCase):
         desc, part = split_stacked_cell("motor base\nMB-100", prefer_split=True)
         self.assertEqual(desc, "motor base")
         self.assertEqual(part, "MB-100")
+
+    def test_ocr_ditto_and_unit_preservation(self) -> None:
+        self.assertEqual(strip_ocr_junk('"'), '"')
+        self.assertEqual(strip_ocr_junk("S355J2 ;"), "S355J2")
+        self.assertEqual(strip_ocr_junk("$355J2"), "S355J2")
+        self.assertEqual(strip_ocr_junk("SLEEVE @30x20"), "SLEEVE Ø30x20")
+        self.assertEqual(clean_ocr_quantity("1 SET"), "1 SET")
+        self.assertEqual(clean_ocr_quantity('"'), '"')
 
 
 class TestTableClassifier(unittest.TestCase):

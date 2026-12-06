@@ -107,7 +107,7 @@
               "item": "13",
               "part_number": "MB-000-07",
               "description": "slide rail isa 50x50x6 x 1150",
-              "material": "\"",
+              "material": "ms",
               "quantity": 1,
               "extra": {}
             },
@@ -115,7 +115,7 @@
               "item": "14",
               "part_number": "MB-000-08",
               "description": "adjusting screw block 55x80x35",
-              "material": "\"",
+              "material": "ms",
               "quantity": 2,
               "extra": {}
             },

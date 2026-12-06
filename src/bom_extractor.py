@@ -502,6 +502,8 @@ def extract_page_boms(
 
     boms_out: list[dict[str, Any]] = []
     for tbl, rows, _ in grouped_boms:
+        # Resolve ditto marks again across merged continuation tables (e.g. Set 4 p1 items 13-14)
+        resolve_ditto_rows(rows)
         # Check if table title carries a specific kit/assembly code (e.g. "fixing kit MB-290")
         asm = sheet_assembly
         if tbl.title:
