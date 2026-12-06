@@ -54,9 +54,9 @@ pip install -r requirements.txt
 
   
 ### 3.To get output and validate
-.\.venv\Scripts\python.exe extract.py analyzer-tensor-bom-challenge-pack output    
+\.venv\Scripts\python.exe extract.py analyzer-tensor-bom-challenge-pack output    
 
-.\.venv\Scripts\python.exe analyzer-tensor-bom-challenge-pack\score.py --validate output
+\.venv\Scripts\python.exe analyzer-tensor-bom-challenge-pack\score.py --validate output
 
 
 ## Usage
